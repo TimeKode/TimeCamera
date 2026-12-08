@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Time Camera</string>
+    <string name="permission_title">Camera Access Required</string>
+    <string name="permission_rationale">Time Camera needs access to your camera and microphone to capture photos, record video, and render real-time Photographic Styles.</string>
+    <string name="permission_denied_permanently">Camera access was denied. Enable Camera permissions in Android Settings to use Time Camera.</string>
+    <string name="action_allow_camera">Enable Camera</string>
+    <string name="action_open_settings">Open Settings</string>
+    <string name="lens_back_label">Rear Camera</string>
+    <string name="lens_front_label">Front Camera</string>
+    <string name="action_switch_camera">Flip Camera</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="glass_corner_card">28dp</dimen>
+    <dimen name="glass_corner_pill">24dp</dimen>
+    <dimen name="glass_corner_chip">16dp</dimen>
+    <dimen name="glass_stroke_width">1dp</dimen>
+    <dimen name="glass_elevation">8dp</dimen>
+    <dimen name="screen_edge_margin">16dp</dimen>
+</resources>

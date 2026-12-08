@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="viewfinder_canvas">#FFF2F4F8</color>
+    <color name="glass_surface_primary">#CCFFFFFF</color>
+    <color name="glass_surface_secondary">#99FFFFFF</color>
+    <color name="glass_surface_elevated">#EBFFFFFF</color>
+    <color name="glass_surface_pressed">#F5FFFFFF</color>
+    <color name="glass_stroke_specular">#E6FFFFFF</color>
+    <color name="glass_stroke_hairline">#24000000</color>
+    <color name="glass_tint_ambient">#26EAF1FB</color>
+    <color name="text_primary_glass">#FF10131A</color>
+    <color name="text_secondary_glass">#B310131A</color>
+    <color name="text_tertiary_glass">#7310131A</color>
+    <color name="accent_liquid_blue">#FF007AFF</color>
+    <color name="accent_shutter_warm">#FFFFB800</color>
+    <color name="accent_record_crimson">#FFFF3B30</color>
+</resources>
