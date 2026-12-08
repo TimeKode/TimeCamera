@@ -4,7 +4,7 @@ plugins {
 
 android {
     namespace = "com.time.camera"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "com.time.camera"
